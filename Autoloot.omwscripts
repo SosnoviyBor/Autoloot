@@ -1,0 +1,3 @@
+PLAYER: scripts/Autoloot/player.lua
+
+MENU: scripts/Autoloot/settingsMenu.lua
